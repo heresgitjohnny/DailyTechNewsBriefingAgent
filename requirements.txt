@@ -1,0 +1,9 @@
+# No external dependencies required for Lambda deployment
+# Lambda runtime includes: os, json, boto3, logging, datetime, xml.etree.ElementTree, urllib, email
+# 
+# This file is kept for reference on local development/testing only:
+# - boto3 is included in Lambda runtime
+# - feedparser is REPLACED with built-in xml.etree.ElementTree
+# 
+# If you want to use feedparser locally for testing:
+# pip install feedparser==6.0.10
